@@ -1,0 +1,6 @@
+@SchoolSchedule_HostAddress = http://localhost:5224
+
+GET {{SchoolSchedule_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
